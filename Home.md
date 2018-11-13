@@ -1,21 +1,21 @@
-# Introduction
-* Introduction to artoolkitX
-* System requirements
-* artoolkitX Quick Start
-* artoolkitX License Terms
-# Developing an application using artoolkitX
-### artoolkitX application programming interfaces (APIs)
-* artoolkitX API overview
-* artoolkitX C/C++ API reference
-* artoolkitX Java API reference
-* artoolkitX video module configuration reference
-### Setting up the build environment for application development
-* Setting up for developing an artoolkitX for Android app
-* Setting up for developing an artoolkitX for iOS app
-* Setting up for developing an artoolkitX for macOS app
-* Setting up for developing an artoolkitX for Linux app
-* Setting up for developing an artoolkitX for Windows app
-# The artoolkitX architecture
+# 简介
+* 介绍artoolkitX
+* 系统要求
+* artoolkitX 快速开始
+* artoolkitX 许可条款
+# 使用artoolkitX开发应用
+### artoolkitX api接口 (APIs)
+* artoolkitX API 概述
+* artoolkitX C/C++ API 索引
+* artoolkitX Java API 索引
+* artoolkitX 视频模块配置索引
+### 设置开发环境
+* 设置Android应用开发环境
+* 设置iOS应用开发环境
+* 设置macOS应用开发环境
+* 设置Linux应用开发环境
+* 设置Windows应用开发环境
+# artoolkitx架构
 * Overview
 * Android connection points
 # artoolkitX development tasks
