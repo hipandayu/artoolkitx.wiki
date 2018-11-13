@@ -1,30 +1,35 @@
-# 简介
-* 介绍artoolkitX
-* 系统要求
-* artoolkitX 快速开始
-* artoolkitX 许可条款
-# 使用artoolkitX开发应用
-### artoolkitX api接口 (APIs)
-* artoolkitX API 概述
-* artoolkitX C/C++ API 索引
-* artoolkitX Java API 索引
-* artoolkitX 视频模块配置索引
-### 设置开发环境
-* 设置Android应用开发环境
-* 设置iOS应用开发环境
-* 设置macOS应用开发环境
-* 设置Linux应用开发环境
-* 设置Windows应用开发环境
-# artoolkitx架构
-* Overview
-* Android connection points
+# Introduction
+* [[Introduction to artoolkitX]]
+* [[System requirements]]
+* [artoolkitX Quick Start](https://github.com/artoolkitx/artoolkitx/blob/master/Quick%20start.md)
+* [[artoolkitX License Terms]]
+
+# Developing an application using artoolkitX
+## artoolkitX application programming interfaces (APIs)
+* [[artoolkitX API overview]]
+* [[artoolkitX C/C++ API reference|http://artoolkitx.github.io/artoolkitx/Documentation/APIReference/ARX/]]
+* [[artoolkitX Java API reference|http://artoolkitx.github.io/artoolkitx/Source/ARXJ/ARXJProj/doc/]]
+* [[artoolkitX video module configuration reference]]
+
+## Setting up the build environment for application development
+* [[Setting up for developing an artoolkitX for Android app]]
+* [[Setting up for developing an artoolkitX for iOS app]]
+* [[Setting up for developing an artoolkitX for macOS app]]
+* [[Setting up for developing an artoolkitX for Linux app]]
+* [[Setting up for developing an artoolkitX for Windows app]]
+
+# The artoolkitX architecture
+- [[Overview | Architecture overview]]
+- [[Android connection points | Android connection points]]
+
 # artoolkitX development tasks
-* Creating and using square pictorial markers
-* Creating and using square barcode markers
-* Creating and using NFT markers
-* Creating and using 2D Markers (Beta)
-* Using the artoolkitX distributed camera calibration system
+- [[Creating and using square pictorial markers]]
+- [[Creating and using square barcode markers]]
+- [[Creating and using NFT markers]]
+- [[Creating and using 2D Markers (Beta)]]
+- [[Using the artoolkitX distributed camera calibration system]]
+
 # Building artoolkitX from source
-* The artoolkitX build system
-* Building artoolkitX prerequisites
-* Known issuesKnown issues
+* [[The artoolkitX build system]]
+* [[Building artoolkitX prerequisites]]
+* [[Known issues]]
