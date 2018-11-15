@@ -1,5 +1,5 @@
 # Introduction
-* [[Introduction to artoolkitX]]
+* [[Introduction to artoolkitX]][简介](Introduction to artoolkitX)
 * [[System requirements]]
 * [[artoolkitX Quick Start]]
 * [[artoolkitX License Terms]]
